@@ -1,0 +1,10 @@
+{
+  "api_base": "https://licensesss.onrender.com",
+  "client_id": "185bb6d7-566e-4575-9381-76670d550a8a",
+  "tenant": "consumers",
+  "scopes": ["offline_access", "https://graph.microsoft.com/Mail.Read"],
+  "redirect_base": "http://127.0.0.1",
+  "puertos": [53682, 53683, 53684, 53685],
+  "version": "1.0.0",
+  "grace_horas_offline": 12
+}
